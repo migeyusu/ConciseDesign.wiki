@@ -1,0 +1,2 @@
+Welcome to the ConciseDesign wiki!
+ConcisDesign is a powerfull and basic wpf and mvvm library. Get from [nuget](https://www.nuget.org/packages/ConciseDesign.WPF/) then add resource into app.xml with item:  <ResourceDictionary Source="ControlStyles.xaml" />
